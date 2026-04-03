@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Room Explorer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-mode">
+
+<h1>Find a way out 🗝️</h1>
+
+<div class="scene">
+  <img id="roomImage" src="room.png" alt="Pixel room">
+
+  <div class="hotspot door" onclick="clickDoor()"></div>
+  <div class="hotspot drawer" onclick="openDrawer()"></div>
+  <div class="hotspot laptop" onclick="openLaptop()"></div>
+  <div class="hotspot poster" onclick="readPoster()"></div>
+  <div class="hotspot lamp" onclick="toggleLight()"></div>
+  <div class="hotspot drawer2" onclick="openDrawer2()"></div>
+</div>
+
+<p id="inventory">Inventory: Empty</p>
+<div id="message">> Click around to explore...</div>
+
+<script src="script.js"></script>
+</body>
+</html>

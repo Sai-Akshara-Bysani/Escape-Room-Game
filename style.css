@@ -1,0 +1,67 @@
+body {
+  margin: 0;
+  font-family: monospace;
+  text-align: center;
+  transition: all 0.4s ease;
+}
+
+body.dark-mode {
+  background: #111;
+  color: #eee;
+}
+
+body.light-mode {
+  background: #f5f5f5;
+  color: #111;
+}
+
+h1 {
+  margin: 20px;
+}
+
+.scene {
+  position: relative;
+  max-width: 900px;
+  margin: auto;
+}
+
+.scene img {
+  width: 100%;
+  display: block;
+  border-radius: 6px;
+  transition: opacity 0.3s ease, filter 0.4s ease;
+}
+
+body.dark-mode .scene img {
+  filter: brightness(0.6);
+}
+
+body.light-mode .scene img {
+  filter: brightness(1.1);
+}
+
+.hotspot {
+  position: absolute;
+  cursor: pointer;
+}
+
+.hotspot:hover {
+  outline: 2px solid cyan;
+}
+
+.door   { top: 10%; left: 75%; width: 20%; height: 70%; }
+.drawer { top: 76%; left: 32%; width: 11%; height: 10%; }
+.laptop { top: 38%; left: 42%; width: 20%; height: 20%; }
+.poster { top: 7%; left: 11%; width: 21%; height: 40%; }
+.lamp   { top: 25%; left: 63%; width: 10%; height: 20%; }
+.drawer2 { top: 64%; left: 4%; width: 20%; height: 10%; }
+
+#message {
+  margin-top: 15px;
+  font-size: 18px;
+}
+
+#inventory {
+  margin-top: 10px;
+  font-size: 16px;
+}
